@@ -15,6 +15,9 @@ Run:  streamlit run app/app.py
 
 from __future__ import annotations
 
+import utils.http_session
+import utils.transport
+import utils.session
 import difflib
 import json
 import sys
